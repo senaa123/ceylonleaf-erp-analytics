@@ -1,0 +1,9 @@
+config.py
+data/
+*.pbix
+__pycache__/
+*.pyc
+.env
+.venv/
+
+01_odoo_genarator/
